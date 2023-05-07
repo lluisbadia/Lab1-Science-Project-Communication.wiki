@@ -1,0 +1,1 @@
+In order to access data easily and to facilitate the procedure of the game we have used lists
