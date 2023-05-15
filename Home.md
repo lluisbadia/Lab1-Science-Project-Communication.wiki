@@ -27,6 +27,7 @@ Interactive gameplay: Enjoy a user-friendly interface that allows players to tak
 ## Installation
 - Clone the code from the respoitory file and launch it in Spyder or Jupyter notebook in Python language.
 
+## Contact
 For any questions or feedback, please contact us at lluis.badiai01@estudiant.upf.edu
 
 Enjoy playing Four in a Row!
