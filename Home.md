@@ -10,6 +10,21 @@ To validate the functionality and performance of the computational "Four in a Ro
 
 Overall, our computational implementation of the "Four in a Row" game using Python and the resources provided by Professor Enric Peig demonstrates a easy way to play the game.
 
+## Features
+Interactive gameplay: Enjoy a user-friendly interface that allows players to take turns dropping tokens into the game grid.
+- One-player mode: Play against the computer
+- Win condition detection: The game automatically detects when a player has successfully connected four tokens in a row, resulting in a victory.
+- Error handling: Prevents invalid moves, such as dropping a token in a column that is already full.
 
+## How to Play
+1. Start the game by launching the application in "Spyder" or "Jupyter Notebook" (feel free to copy the code from the repository)
+2. The game grid will be displayed, consisting of a  matrix representing the playing board.
+3. Each player takes turns selecting a column to drop their token into. Tokens will fill up from the bottom of the selected column.
+4. The first player to connect four tokens of their own color in a row (horizontally, vertically, or diagonally) wins the game.
 
+## Installation
+- Clone the code from the respoitory file and launch it in Spyder or Jupyter notebook in Python language.
 
+For any questions or feedback, please contact us at lluis.badiai01@estudiant.upf.edu
+
+Enjoy playing Four in a Row!
