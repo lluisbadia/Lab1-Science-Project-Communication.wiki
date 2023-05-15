@@ -9,7 +9,7 @@ The game "Four in a Row" is a two-player board game played on a grid typically c
 ## Resources
 For the implementation of the computational version of the "Four in a Row" game, we utilized the Python programming language. We utilized resources provided by our professor Enric Peig to enhance the game's functionality along others (mentioned in README file).
 
-# Validation and performance
+## Validation and performance
 To validate the functionality and performance of the computational "Four in a Row" game, we conducted extensive testing. We designed various test scenarios, including different board configurations and player strategies, but as we are not implementing AI, the machine plays randomly.
 
 ## Features
